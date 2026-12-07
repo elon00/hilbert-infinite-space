@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hilbert_infinite_space_reentrancy_blocked
+#print axioms hilbert_infinite_space_underpaid_rejected
+#print axioms hilbert_infinite_space_zero_owner_rejected
+#print axioms hilbert_infinite_space_mint_preserves_cap
+#print axioms hilbert_infinite_space_mint_conserves_supply_diff
+end LeanVerify
